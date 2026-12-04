@@ -7,7 +7,7 @@ X-WR-CALNAME:Southeast Beast 16u
 X-WR-CALDESC:The event schedule for the Southeast Beast 16u Ice Hockey team
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-12-02 20:02:18
+X-TS-TIMESTAMP:2026-12-03 23:24:35
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -117,34 +117,19 @@ SEQUENCE:0
 SUMMARY:Southeast Beast 16u at Carshield 16U AAA
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261119T122739
+DTSTAMP:20261203T082246
 UID:10201455-368898798
-DTSTART:20261212T000000
-DTEND:20261213T000000
-DESCRIPTION:https://waterloominorhockey.com/Tournaments/6456/Gold_Puck_AAA_
- Tournament/\n\nArenas: RIM Park - Waterloo Memorial Recreation Complex - A
- lbert McCormick Community Centre\n\nThis is a stay-to-play\n\nPlease make 
- sure your passports are up to date for this one! -   (Arrival Time: 12:00 
- AM (EST)) 
-LAST-MODIFIED:20261119T122739
-LOCATION:Waterloo ON
+DTSTART;TZID=America/New_York:20261211T083000
+DTEND;TZID=America/New_York:20261211T094500
+DESCRIPTION:Location: Albert McCormick Community Centre - West Arena\n http
+ s://waterloominorhockey.com/Tournaments/6456/Gold_Puck_AAA_Tournament/\n\n
+ Arenas: RIM Park - Waterloo Memorial Recreation Complex - Albert McCormick
+  Community Centre\n\nThis is a stay-to-play\n\nPlease make sure your passp
+ orts are up to date for this one! -   (Arrival Time:  7:30 AM (EST)) 
+LAST-MODIFIED:20261203T082246
+LOCATION:500 Parkside Dr\, Waterloo\, ON N2L 5J4\, Canada
 SEQUENCE:0
-SUMMARY:Southeast Beast 16u at TBD
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T134614
-UID:10201455-368898861
-DTSTART:20261219T000000
-DTEND:20261220T000000
-DESCRIPTION:Location: Car Shield Sportsplex\n https://unitedtier1hockeyleag
- ue.com/missouri/\n\nStay to play but we have paid a fee to avoid that in t
- he past.  We will try to do so again.\n\nLocation: Maryville University (&
-  surrounding rinks- in small print)\nDec 18-20 -   (Arrival Time: 12:00 AM
-  (EST)) 
-LAST-MODIFIED:20261126T134614
-LOCATION:530 N. Eatherton Rd Chesterfield\, MO 63005
-SEQUENCE:0
-SUMMARY:Southeast Beast 16u vs TBD
+SUMMARY:Southeast Beast 16u vs Southern Tier Admirals
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260605T135445
@@ -2377,5 +2362,41 @@ LAST-MODIFIED:20261125T202527
 LOCATION:500 Howard Baker Jr Blvd\, Knoxville\, TN 37915
 SEQUENCE:0
 SUMMARY:Southeast Beast 16u - Practice
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T082526
+UID:10201455-377139386
+DTSTART;TZID=America/New_York:20261211T153000
+DTEND;TZID=America/New_York:20261211T164500
+DESCRIPTION:Location: RIM Park - Optimist Rink\n   (Arrival Time:  2:30 PM 
+ (EST)) 
+LAST-MODIFIED:20261203T082526
+LOCATION:2001 University Ave E\, Waterloo\, ON N2J 4G8\, Canada
+SEQUENCE:0
+SUMMARY:Southeast Beast 16u vs Guelph Jr. Gryphons
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T082638
+UID:10201455-377139417
+DTSTART;TZID=America/New_York:20261212T101500
+DTEND;TZID=America/New_York:20261212T113000
+DESCRIPTION:Location: RIM Park - Optimist rink\n   (Arrival Time:  9:15 AM 
+ (EST)) 
+LAST-MODIFIED:20261203T082638
+LOCATION:2001 University Ave E\, Waterloo\, ON N2J 4G8\, Canada
+SEQUENCE:0
+SUMMARY:Southeast Beast 16u vs Quinte Red Devils
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T082754
+UID:10201455-377139435
+DTSTART;TZID=America/New_York:20261212T164500
+DTEND;TZID=America/New_York:20261212T180000
+DESCRIPTION:Location: RIM Park - Pillars rink\n   (Arrival Time:  3:45 PM (
+ EST)) 
+LAST-MODIFIED:20261203T082754
+LOCATION:2001 University Ave E\, Waterloo\, ON N2J 4G8\, Canada
+SEQUENCE:0
+SUMMARY:Southeast Beast 16u vs Waterloo Wolves
 END:VEVENT
 END:VCALENDAR
