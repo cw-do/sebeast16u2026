@@ -7,7 +7,7 @@ X-WR-CALNAME:Southeast Beast 16u
 X-WR-CALDESC:The event schedule for the Southeast Beast 16u Ice Hockey team
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-12-11 09:42:51
+X-TS-TIMESTAMP:2026-12-12 04:11:27
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -68,7 +68,7 @@ SEQUENCE:0
 SUMMARY:Southeast Beast 16u at Carshield 16U AAA
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261203T082246
+DTSTAMP:20261211T100236
 UID:10201455-368898798
 DTSTART;TZID=America/New_York:20261211T083000
 DTEND;TZID=America/New_York:20261211T094500
@@ -77,26 +77,25 @@ DESCRIPTION:Location: Albert McCormick Community Centre - West Arena\n http
  Arenas: RIM Park - Waterloo Memorial Recreation Complex - Albert McCormick
   Community Centre\n\nThis is a stay-to-play\n\nPlease make sure your passp
  orts are up to date for this one! -   (Arrival Time:  7:30 AM (EST)) 
-LAST-MODIFIED:20261203T082246
+LAST-MODIFIED:20261211T100236
 LOCATION:500 Parkside Dr\, Waterloo\, ON N2L 5J4\, Canada
 SEQUENCE:0
 SUMMARY:Southeast Beast 16u vs Southern Tier Admirals
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20260605T135445
+DTSTAMP:20261211T194542
 UID:10201455-368899173
 DTSTART:20270109T000000
 DTEND:20270110T000000
-DESCRIPTION:https://unitedtier1hockeyleague.com/missouri/\nJanuary 8-10\n\n
- All teams must be prepared to play at 7:30 am on the first day of the even
- t and all play is scheduled to end by 5 pm on the last day.--- so drive up
-  Thursday night possibly.  \n\nThis IS a stay-to-play and I will send out 
- a hotel link when I get it or see if we can pay a fee to get out of it. - 
-   (Arrival Time: 12:00 PM (Eastern Time (US & Canada))) 
-LAST-MODIFIED:20260605T135445
+DESCRIPTION:January 8-10\n\nAll teams must be prepared to play at 7:30 am o
+ n the first day of the event and all play is scheduled to end by 5 pm on t
+ he last day.--- so drive up Thursday night possibly.  \n\nThis IS a stay-t
+ o-play and I will send out a hotel link when I get it or see if we can pay
+  a fee to get out of it. -   (Arrival Time: 12:00 AM (EST)) 
+LAST-MODIFIED:20261211T194542
 LOCATION:Pittsburgh
 SEQUENCE:0
-SUMMARY:Southeast Beast 16u vs TBD
+SUMMARY:Southeast Beast 16u at TBD
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260605T135932
@@ -2245,13 +2244,13 @@ SEQUENCE:0
 SUMMARY:Southeast Beast 16u - Practice
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261203T082526
+DTSTAMP:20261211T163103
 UID:10201455-377139386
 DTSTART;TZID=America/New_York:20261211T153000
 DTEND;TZID=America/New_York:20261211T164500
 DESCRIPTION:Location: RIM Park - Optimist Rink\n   (Arrival Time:  2:30 PM 
  (EST)) 
-LAST-MODIFIED:20261203T082526
+LAST-MODIFIED:20261211T163103
 LOCATION:2001 University Ave E\, Waterloo\, ON N2J 4G8\, Canada
 SEQUENCE:0
 SUMMARY:Southeast Beast 16u vs Guelph Jr. Gryphons
