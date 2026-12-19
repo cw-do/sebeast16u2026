@@ -7,7 +7,7 @@ X-WR-CALNAME:Southeast Beast 16u
 X-WR-CALDESC:The event schedule for the Southeast Beast 16u Ice Hockey team
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-12-18 19:31:06
+X-TS-TIMESTAMP:2026-12-19 03:52:24
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -98,17 +98,16 @@ SEQUENCE:0
 SUMMARY:Southeast Beast 16u at TBD
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20260605T135932
+DTSTAMP:20261218T150350
 UID:10201455-368899383
 DTSTART:20270116T000000
 DTEND:20270117T000000
-DESCRIPTION:https://nat1hl.com/\nInformation online is from last year.  Loo
- ks like Friday 1/15 to Sunday 1/17.  Detroit/Troy Michigan area.\n\nIt is 
- a stay-to-play. -   (Arrival Time: 12:00 PM (Eastern Time (US & Canada))) 
-LAST-MODIFIED:20260605T135932
-LOCATION:Troy\, MI
+DESCRIPTION:Alpha Tournament Company MLK Classic https://share.google/8TjQJ
+ levrknFxzF9N\n\nIt is a stay-to-play. -   (Arrival Time: 12:00 AM (EST)) 
+LAST-MODIFIED:20261218T150350
+LOCATION:Pittsburgh
 SEQUENCE:0
-SUMMARY:Southeast Beast 16u vs TBD
+SUMMARY:Southeast Beast 16u at TBD
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260730T143419
