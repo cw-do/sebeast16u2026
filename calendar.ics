@@ -7,7 +7,7 @@ X-WR-CALNAME:Southeast Beast 16u
 X-WR-CALDESC:The event schedule for the Southeast Beast 16u Ice Hockey team
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-12-30 04:51:57
+X-TS-TIMESTAMP:2026-12-30 15:13:39
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -2247,14 +2247,14 @@ SEQUENCE:0
 SUMMARY:Southeast Beast 16u at Navy Youth Hockey
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261229T154635
+DTSTAMP:20261230T094400
 UID:10201455-377828001
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T101500
-DESCRIPTION:Location: Pittsburgh Ice Arena - White rink\n  \n Uniform: Blac
- k (Arrival Time:  8:00 AM (EST)) 
-LAST-MODIFIED:20261229T154635
-LOCATION:700 Craigdell Rd\, New Kensington\, PA 15068\, United States
+DESCRIPTION:Location: Alpha Ice Complex - USA rink\n  \n Uniform: Black (Ar
+ rival Time:  8:00 AM (EST)) 
+LAST-MODIFIED:20261230T094400
+LOCATION:66 Alpha Dr W Pittsburgh\, PA\, United States
 SEQUENCE:0
 SUMMARY:Southeast Beast 16u vs Valley Forge Minutemen
 END:VEVENT
