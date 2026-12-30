@@ -7,7 +7,7 @@ X-WR-CALNAME:Southeast Beast 16u
 X-WR-CALDESC:The event schedule for the Southeast Beast 16u Ice Hockey team
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-12-29 20:28:05
+X-TS-TIMESTAMP:2026-12-30 04:51:57
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -83,19 +83,17 @@ SEQUENCE:0
 SUMMARY:Southeast Beast 16u vs Southern Tier Admirals
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T194542
+DTSTAMP:20261229T155512
 UID:10201455-368899173
-DTSTART:20270109T000000
-DTEND:20270110T000000
-DESCRIPTION:January 8-10\n\nAll teams must be prepared to play at 7:30 am o
- n the first day of the event and all play is scheduled to end by 5 pm on t
- he last day.--- so drive up Thursday night possibly.  \n\nThis IS a stay-t
- o-play and I will send out a hotel link when I get it or see if we can pay
-  a fee to get out of it. -   (Arrival Time: 12:00 AM (EST)) 
-LAST-MODIFIED:20261211T194542
-LOCATION:Pittsburgh
+DTSTART;TZID=America/New_York:20270108T161500
+DTEND;TZID=America/New_York:20270108T173000
+DESCRIPTION:Location: Pittsburgh Ice Arena - Blue rink\n January 8-10\n\nht
+ tps://superserieshockey.com/wp-content/uploads/2026/12/EPSS-Pittsburgh-Sch
+ edule-v2.pdf -  \n Uniform: Black (Arrival Time:  4:15 PM (EST)) 
+LAST-MODIFIED:20261229T155512
+LOCATION:700 Craigdell Rd\, New Kensington\, PA 15068\, United States
 SEQUENCE:0
-SUMMARY:Southeast Beast 16u at TBD
+SUMMARY:Southeast Beast 16u vs Hampton Roads Whalers
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T150350
@@ -2222,5 +2220,42 @@ LAST-MODIFIED:20261212T175232
 LOCATION:2001 University Ave E\, Waterloo\, ON N2J 4G8\, Canada
 SEQUENCE:0
 SUMMARY:Southeast Beast 16u vs Waterloo Wolves
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T155503
+UID:10201455-377827185
+DTSTART;TZID=America/New_York:20270109T080000
+DTEND;TZID=America/New_York:20270109T091500
+DESCRIPTION:Location: Alpha Ice Complex - Canada rink\n January 8-10\n\nhtt
+ ps://superserieshockey.com/wp-content/uploads/2026/12/EPSS-Pittsburgh-Sche
+ dule-v2.pdf -  \n Uniform: White (Arrival Time:  7:00 AM (EST)) 
+LAST-MODIFIED:20261229T155503
+LOCATION:66 Alpha Dr W Pittsburgh\, PA\, United States
+SEQUENCE:0
+SUMMARY:Southeast Beast 16u at Pittsburgh Icemen
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T153830
+UID:10201455-377827546
+DTSTART;TZID=America/New_York:20270109T170000
+DTEND;TZID=America/New_York:20270109T181500
+DESCRIPTION:Location: Pittsburgh Ice Arena - White rink\n  \n Uniform: Whit
+ e (Arrival Time:  4:00 PM (EST)) 
+LAST-MODIFIED:20261229T153830
+LOCATION:700 Craigdell Rd\, New Kensington\, PA 15068\, United States
+SEQUENCE:0
+SUMMARY:Southeast Beast 16u at Navy Youth Hockey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T154635
+UID:10201455-377828001
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T101500
+DESCRIPTION:Location: Pittsburgh Ice Arena - White rink\n  \n Uniform: Blac
+ k (Arrival Time:  8:00 AM (EST)) 
+LAST-MODIFIED:20261229T154635
+LOCATION:700 Craigdell Rd\, New Kensington\, PA 15068\, United States
+SEQUENCE:0
+SUMMARY:Southeast Beast 16u vs Valley Forge Minutemen
 END:VEVENT
 END:VCALENDAR
